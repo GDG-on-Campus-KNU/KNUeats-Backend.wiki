@@ -140,7 +140,7 @@ menu(N)
             {
                 "id": -,
                 "restaurantId": -,
-                "name": "파인트",Strn
+                "name": "파인트",
                 "price": "8,900원"
             },
             {
@@ -231,7 +231,7 @@ menu(N)
 
   - return type :
 	```
-	ex) https://knueat.herokuapp.com/eats/location/북문
+	ex) https://knueat.herokuapp.com/location/북문
 
 	[
 	    {
