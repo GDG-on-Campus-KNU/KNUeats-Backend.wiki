@@ -79,11 +79,11 @@ menu(N)
 
   https://knueat.herokuapp.com/category/{category}
 
-  ### Category : STRING
+  - Category : STRING
 
     - 한식, 분식, 양식, 일식, 카페/디저트, 중식, 아시안, 술집, 기타
 
-  ### return type :
+  - return type :
 
     ```
     ex) https://knueat.herokuapp.com/category/중식
@@ -123,7 +123,7 @@ menu(N)
 
   https://knueat.herokuapp.com/{id}
 
-  ### return type :
+  - return type :
 
     ```
     예) : [https://knueat.herokuapp.com](https://knueat.herokuapp.com/)/{id}
@@ -174,7 +174,7 @@ menu(N)
 
   **Request Parameters : word=value**
 
-  ### return type :
+  - return type :
 
     ```
     ex} https://knueat.herokuapp.com/search?word=떡볶이
@@ -225,11 +225,11 @@ menu(N)
 
   https://knueat.herokuapp.com/location/{location}
 
-  ### {location} : STRING
+  - {location} : STRING
 
     - 북문/동문/쪽문/서문
 
-  ### return type :
+  - return type :
 	```
 	ex) https://knueat.herokuapp.com/eats/location/북문
 
